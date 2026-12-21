@@ -1,5 +1,9 @@
 # Gas Melon
 
+<p align="center">
+  <img src="docs/assets/jane-doe.jpg" alt="Jane Doe — maskot Gas Melon" width="100%">
+</p>
+
 **Gas Melon** adalah aplikasi *command-line* sederhana untuk mencatat penjualan tabung LPG 3 kg (si "melon" hijau). Dibuat dengan **C++** sebagai proyek belajar yang dirancang agar mudah dikembangkan (*scalable*) dari program kecil menjadi aplikasi yang lebih serius.
 
 Tujuan proyek ini bukan sekadar "bisa jalan", tetapi juga melatih kebiasaan menulis kode yang rapi, terstruktur, dan mudah dirawat.
@@ -15,6 +19,7 @@ Tujuan proyek ini bukan sekadar "bisa jalan", tetapi juga melatih kebiasaan menu
 - [Struktur Proyek](#struktur-proyek)
 - [Roadmap](#roadmap)
 - [Kontribusi](#kontribusi)
+- [Kredit Aset](#kredit-aset)
 - [Lisensi](#lisensi)
 
 ---
@@ -108,7 +113,9 @@ Gas-Melon/
 ├── src/            # Kode sumber C++
 ├── include/        # Header (.hpp) bila ada
 ├── data/           # Data penjualan lokal (tidak di-commit)
-├── docs/           # Dokumentasi tambahan
+├── docs/
+│   └── assets/
+│       └── jane-doe.jpg   # Banner / maskot proyek
 ├── tests/          # Unit test
 ├── README.md
 ├── LICENSE
@@ -143,9 +150,24 @@ Mohon jaga gaya kode tetap konsisten dan sertakan penjelasan singkat pada setiap
 
 ---
 
+## Kredit Aset
+
+Banner di atas adalah ilustrasi karakter **Jane Doe** dari game *Zenless Zone Zero*
+(fan art, sumber: wallhaven). Hak cipta karakter dan karya seninya sepenuhnya milik
+**HoYoverse** dan seniman aslinya. Gambar ini hanya dipakai sebagai maskot/dekorasi
+non-komersial.
+
+> Lisensi MIT proyek ini **hanya berlaku untuk kode sumber**, bukan untuk gambar di
+> `docs/assets/`.
+
+Kredit lengkap:
+
+- Karakter Jane Doe — © HoYoverse (*Zenless Zone Zero*)
+- Ilustrasi — karya seniman asli (didistribusikan via wallhaven)
+
 ## Lisensi
 
-Proyek ini dilisensikan di bawah [MIT License](LICENSE).
+Kode sumber proyek ini dilisensikan di bawah [MIT License](LICENSE).
 
 ---
 
