@@ -1,0 +1,82 @@
+# ==== Build output ====
+build/
+build-*/
+bin/
+obj/
+out/
+dist/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+compile_commands.json
+
+# ==== Compiled binaries ====
+gas-melon
+gas-melon.exe
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.so.*
+*.dylib
+*.dll
+*.exe
+*.out
+*.app
+
+# ==== Debug / profiling ====
+*.dSYM/
+*.pdb
+*.ilk
+*.gcda
+*.gcno
+*.gcov
+vgcore.*
+core
+core.*
+perf.data*
+
+# ==== Dependency / tooling caches ====
+.cache/
+.ccls-cache/
+.clangd/
+.ccache/
+
+# ==== Application data (data penjualan lokal) ====
+data/
+*.csv
+*.db
+*.sqlite
+*.sqlite3
+*.log
+
+# ==== Editor & IDE ====
+.vscode/
+.idea/
+*.swp
+*.swo
+*.swn
+*~
+.netrw_liststyle
+tags
+cscope.*
+
+# ==== OS generated ====
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# ==== Environment / secrets ====
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets.*
